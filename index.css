@@ -1,0 +1,534 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: white;
+}
+.Heading{
+    background-color: black;
+    justify-content: space-between ;
+}
+h4{
+   color: white;
+}
+.james{
+    /* width: 1000px; */
+    text-decoration: none;
+}
+.explores:hover{
+    border: 2px solid rgba(219, 217, 217, 0.801);
+}
+input{
+  background-color: black;
+  color: white;
+  border: 2px solid white;
+  padding: 10px;
+  border-radius: 5px;
+}
+.Heading{
+    display: flex;
+    justify-content: space-between;
+    padding: 1em 3em;
+    background-color: black;
+}
+/* img{
+    width: 50px;
+} */
+ /* h6{
+    border: 2px solid red;
+    padding-top: 1px;
+    padding-bottom: 0.1px;
+    font-family: sans-serif;
+    font-size: 9px; 
+} */
+button{
+    background-color: black;
+    padding: 0px;
+    color: white;
+    border: 1px solid red;
+    font-size: xx-small;
+    padding: 3px;
+    border-radius: 4px;
+    font-family: cursive;
+}
+button:hover{
+    background-color: red;
+    color: white;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 1em;
+    font-family: sans-serif;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: large;
+}
+nav ul li a:hover{
+    text-decoration: underline;
+}
+.Paragraph{
+    display: flex;
+    justify-content: space-between;
+    /* background-color: black; */
+    padding: 20px 30px;
+    gap: 3em;
+}
+.James-webb{
+    width: 600px;
+    background-color: aqua;
+}
+
+.Explore{
+     gap: 2em;
+}
+.explores{
+    text-decoration: none;
+}
+.bars{
+    color: white;
+    
+}
+/* @media(max-width: 535px) {
+    .bars{
+        display: block;
+    }
+    .Paragraphs{
+        position: fixed;
+        background-color: black;
+        flex-direction: column;
+        text-align: center;
+        padding: 2em 1em;
+        left: -100%;
+    } */
+
+.examples{
+    background-color: blue;
+}
+.background{
+    width: 1500px;
+    
+}
+.bottom{
+    background-color: black;
+    padding-left: 30px;
+    padding-top: 70px;
+}
+p{
+    color: white;
+    margin-bottom: 40px;
+    font-family: sans-serif;
+}
+h4{
+    color: rgb(219, 216, 216);
+    margin-bottom: 30px;
+    font-family: cursive;
+}
+.background{
+  width: 60px;
+}
+h5{
+    color: white;
+    font-family: sans-serif;
+}
+b{
+    color: white;
+    font-family: sans-serif;
+}
+.join{
+    text-decoration: none;
+    margin-top: 10px;
+}
+.join:hover{
+    border: 3px solid snow;
+}
+.Footer{
+    display: flex;
+    justify-content: center;
+    background-color: black;
+}
+.down{
+    list-style: none; 
+    gap: 1em;
+    background-color: black;
+    flex-direction: column;
+    font-family: sans-serif;
+    margin: 30px;
+}
+.Links:hover{
+   text-decoration: dashed underline;
+}
+.center{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    flex-direction: column;
+    margin: 30px;
+}
+.end{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    flex-direction: column;
+    margin: 30px ;
+}
+.Lines{
+    text-decoration: underline;
+}
+.Follow{
+    color: gainsboro;
+    text-align: center;
+    font-family: sans-serif;
+}
+.Apps{
+    color: rgba(199, 193, 193, 0.863);
+    font-size: 1.5em;
+    display: block;
+}
+.application{
+    border-radius: 5px;
+    box-shadow:  0 0px 10px rgba(243, 237, 237, 0.479);
+    text-align: center;
+    background-color: rgba(194, 193, 193, 0.473);
+}
+.application:hover{
+    transition: all 3s ease-in-out;
+}
+.youtube{
+    color: rgb(194, 190, 190);
+}
+.X{
+    color: rgb(194, 190, 190);
+}
+.instagram{
+    color: rgb(194, 190, 190);
+}
+.facebook{
+    color: rgb(194, 190, 190);
+}
+h6{
+    color: rgb(243, 236, 236);
+    font-family: cursive;
+    text-align: center;
+}
+.letters{
+    text-align: center;
+}
+.index{
+    background-color: black;
+    padding-left: 30px;
+}
+.lastlink{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 80px;
+}
+.main{
+    list-style: none; 
+    gap: 2em;
+    margin-bottom: 40px;
+}
+.navlinks{
+    color: rgba(94, 93, 93, 0.753);
+    font-size: 16px;
+}
+.navlinks:hover{
+    text-decoration: underline;
+}
+.sub{
+    list-style: none; 
+    gap: 2em;
+    padding-bottom: 50px;
+}
+.navlink{
+    color: rgba(136, 135, 135, 0.384);
+    font-size: 16px;
+}
+.image h1{
+    /* background-image: linear-gradient(to left, white, coral);
+    background-clip: text;
+    -webkit-text-fill-color: transparent ; */
+    color: white;
+    font-family: sans-serif;
+    font-size: 50px;
+}
+.news{
+    font-size: 16px;
+}
+h5{
+    margin-top: 10px; 
+    margin-bottom: 2px;
+}
+.image{
+    background-image: url(img/webb-tarantula-neb.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-left: 30px;
+    padding-top: 70px;
+    padding-bottom: 40px;
+}
+.private{
+    color: whitesmoke;
+    font-family: sans-serif;
+    text-decoration: underline dashed white;
+}
+.private:hover{
+    border-radius: 2px;
+    box-shadow:  0 0px 10px rgba(243, 237, 237, 0.479);
+}
+.planet{
+    color: black;
+}
+
+.changing{
+    color: black;
+}
+h1{
+  font-size: 50px; 
+  margin-bottom: 25px; 
+  font-family: sans-serif;
+}
+.Earth’s{
+    color: black;
+    margin: 0px;
+    font-size: 20px;
+    font-family: sans-serif;
+    margin-bottom: 20px;
+}
+.Greenland{
+    width: 500px;
+}
+.iceland{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+}
+.Astronaut{
+    background-image: url(./img/Nasa\ Astronaut\ img.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding-left: 70px;
+    padding-top: 150px;
+    padding-bottom: 80px;
+}
+.Listen{
+    padding: 13px 30px;
+    background-color: rgba(248, 19, 19, 0.938);
+    border: none;
+}
+.Listen:hover{
+    background-color: rgba(211, 8, 8, 0.993);
+}
+.text{
+    font-size: 24px;
+}
+.record{
+    color: white;
+    font-size: 60px;
+}
+.story{
+    font-size: 16px;
+    font-family: sans-serif;
+    padding: 10px;
+}
+.spanish{
+    display: flex;
+    gap: 2.5em;
+    margin-top: 40px;
+}
+.spanish a{
+    color: white;
+    text-decoration: none;
+    font-family: sans-serif;
+
+}
+.spanish a:hover{
+    color: white;
+    text-decoration: underline;
+}
+.Mars{
+    background-image: url(./img/1-pia26635-illustration-giant-asteroid-impacting-ancient-mars.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding-left: 70px;
+    padding-top: 150px;
+    padding-bottom: 80px;
+}
+.inside{
+    color: white;
+    font-size: 50px;
+}
+.material{
+    font-size:17px;
+}
+.Learn{
+    color: white;
+    text-decoration: none;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.Learn h2{
+    font-size: 26px;
+    margin-top: 20px;
+}
+.Learn:hover{
+    text-decoration: underline;
+    transition: all 3s ease-in-out;
+}
+.all{
+    display: flex;
+    gap: 1.5em;
+    justify-content: center;
+    padding: 30px 2px;
+}  
+.all a{
+    text-decoration: none;
+    color: white;
+} 
+.all a:hover{
+    text-decoration: underline white;
+    color: white;
+}
+.all h4{
+     font-size: 30px; 
+     color: white; 
+}
+.mars{
+    background-image: url(./img/272_MarsInSight_poster-jpg.webp);
+    padding: 150px 80px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.mars h4{
+    font-size: 30px;
+    font-family: cursive;
+}
+.planet{
+    padding: 140px 80px;
+    background-image: url(./img/planets3x3-pluto-colormercury-axis-tilt-nolabels-1080p.00001-print.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.planet h4{
+     font-size: 30px;
+     font-family: cursive;
+}
+.Moons{
+    padding: 140px 80px;
+    background-image: url(./img/STScI-01EVSG4P65KZZHCK1KJ9K32FEJ.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.Moons h4{
+     font-size: 30px;
+     font-family: cursive;
+}
+.Eyes{
+    padding: 140px 80px;
+    background-image: url(./img/Eyes_noText.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.Eyes h4{
+     font-size: 30px;
+     font-family: cursive;
+}
+.All{
+    display: flex;
+    gap: 1.5em;
+    justify-content: center;
+    padding: 30px 2px;  
+}
+.All h4{
+    font-family: cursive;
+    font-size: 19px;
+}
+.All a{
+    text-decoration: none;
+}
+.All a:hover{
+    text-decoration: underline grey;
+}
+.Missions{
+    background-image:url(./img/stsci-01gfryyrtctmx197by86mbfcr9.png);
+    padding: 100px 40px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+.Humans{
+    background-image: url(./img/51476067951-e10dfb6875-o.jpg);
+    padding: 100px 40px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.Earth{
+    background-image: url(./img/GSFC_20171208_Archive_e001016~large.jpg);
+    padding: 100px 40px ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.solar{
+    background-image: url(./img/solar-system-illustration-16x9-1.jpg);
+    padding: 100px 40px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.alls{
+    display: flex;
+    gap: 1.5em;
+    justify-content: center;
+    padding: 30px 2px;
+}
+.alls h4{
+    font-size: 19px;
+}
+.alls a{
+    text-decoration: none;
+}
+.alls a:hover{
+    text-decoration: underline grey;
+}
+.universe{
+    background-image: url(./img/ngc5068-1-flat-final.jpg);
+    padding: 100px 40px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.Science{
+    background-image: url(./img/hubble_faq_image-jpg.webp);
+    padding: 100px 40px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.aeronautics{
+    background-image: url(./img/p23-168-087.jpg);
+    padding: 100px 40px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.technology{
+    background-image: url(./img/nasa_technology1.png);
+    padding: 100px 40px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
